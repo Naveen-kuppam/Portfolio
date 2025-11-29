@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="portfolio.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <style>
+    .navbar-brand{
+       background: linear-gradient(90deg, #ff2a6d, #a729ff, #0EF5F9, #ff7e5f);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    }
+    .offcanvas-title{
+      color: #060270;
+    }
+    .navbar button{
+      background-color: white;
+    }
+    .offcanvas{
+      background-color: #7FA7A9;
+    }
+    .nav-color:hover{
+      color: white;
+      scale: 0.3;
+      cursor: pointer;
+    }
+    
+     @media (min-width: 459px) {
+      .navbar {
+        display: none;
+        margin-bottom: 20px;
+      }
+      .image{
+        display: none;
+      }
+     
+    }
+
+    @media (max-width: 991px) {
+      .right {
+        display: none;
+      }
+      .image1{
+           display: none;
+      }
+      
+    }
+    .offcanvas-header{
+      background-color: grey;
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function() {
+      emailjs.init("YOUR_PUBLIC_KEY"); // 👉 Replace with your EmailJS Public Key
+    })();
+  </script>
+</head>
+<body class="body">
+     <div class="bg"> 
+	<div class="container"> 
+	<div class="right  p-2">
+		<div class="name">
+			<h2 class="Main fw-bold">Naveen</h2>
+		</div>
+		<div class="align col-lg-6  fs-5  px-2 py-1 ">
+			<ul class="list-inline px-2 fw-bold">
+				<li class="list-inline-item" ><a href="#three" class="text-decoration-none px-1">About Me</a></li>
+				<li class="list-inline-item"><a href="#Four" class="text-decoration-none px-1 " >Education</a></li>
+				<li class="list-inline-item"><a href="#Five" class="text-decoration-none px-1 ">Skills</a></li>
+				<li  class="list-inline-item"><a href="#Six" class="text-decoration-none px-1 ">Projects</a></li>
+				<li  class="list-inline-item "><a href="#Contact" class="text-decoration-none ">Contact</a></li>
+			</ul>
+		</div>
+	</div>
+</div>
+</div>
+  <nav class="navbar bg fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fs-1 fw-bold" href="#display-1">Naveen</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar">
+      
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div
+        class="offcanvas offcanvas-end"
+        tabindex="-1"
+        tabindex="1"
+        id="offcanvasNavbar"
+        aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header"> 
+          <h5 class="offcanvas-title display-4 fw-bold" id="offcanvasNavbarLabel">Menu</h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="offcanvas"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="offcanvas-body fs-2">
+
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item">
+              <a class="nav-link active" href="#one">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#three">About Me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#Four">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#Five">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#Six">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#Contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+          <div class="image1">
+          <div class="one" id="one">
+          <div class="text">
+            <p>Hello, It's Me</p>
+            <h1 class="padding fw-bold ">Naveen Kumar Kuppam</h1>
+            <h3>And I'm a <span class="span ">Python Full Stack Developer</span></h3>
+            <h6>I build websites using HTML, CSS, JavaScript, React, Python, and Django.</h6>
+
+            <div class="icons">
+              <a href="tel:+919392655416" target="_blank" class="phone"><i class="bi bi-telephone"></i></a>
+            <a href="mailto:nave0742@gmail.com" target="_blank" class="email"><i class="bi bi-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/Naveen-Kumar-Kuppam-939265Kn" target="_blank" class="linkedin"><i class="bi bi-linkedin"></i></a>
+            <a href="https://github.com/Naveen-kuppam" target="_blank" class="github"><i class="bi bi-github"></i></a>
+            </div>
+
+            <button class="two">
+              <a href="Resume.pdf" download="resume.pdf" target="_blank">Download CV</a>
+            </button>
+          </div>
+
+  <div class="img">
+    <img src="nave2.jpg" alt="Naveen Kumar Kuppam">
+  </div>
+        </div>
+      </div>
+
+
+        <div class="image">
+        <div class="one"id="one">
+          <div class="text">
+            <p>Hello, It's Me</p>
+             <div class="img">
+              <img src="nave2.jpg" alt="Naveen Kumar Kuppam">
+            </div>
+            <h1 class=" fw-bold ">Naveen Kumar Kuppam</h1>
+            <h3>And I'm a <span class="span ">Python Full Stack Developer</span></h3>
+            <h6>I build websites using HTML, CSS, JavaScript, React, Python, and Django.</h6>
+
+            <div class="icons">
+              <a href="tel:+919392655416" target="_blank" class="phone"><i class="bi bi-telephone"></i></a>
+            <a href="mailto:nave0742@gmail.com" target="_blank" class="email"><i class="bi bi-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/" target="_blank" class="linkedin"><i class="bi bi-linkedin"></i></a>
+            <a href="https://github.com/Naveen-kuppam" target="_blank" class="github"><i class="bi bi-github"></i></a>
+            </div>
+
+            <button class="two">
+              <a href="Resume.pdf" download="resume.pdf" target="_blank">Download CV</a>
+            </button>
+          </div>
+        </div>
+      </div>
+
+
+
+
+			<div class="container">
+					<div id="three">
+						<h1 class="text-center fw-bold py-5">About Me</h1>
+						<div class="three">
+						<div><img src="nave2.jpg" alt=""></div>
+						<div>
+						<p class="lead fs-4">Hi, I’m Naveen Kumar — an aspiring web developer with a strong passion for building modern, user-friendly websites. I recently completed My Bachelor of Technology in Computer Science Engineering and am currently developing my skills in HTML, CSS, and JavaScript. To put my learning into practice, I’ve created several personal websites that showcase my creativity and growth. Each project has helped me improve my understanding of real-world web development. My goal is to become a professional web developer, and I’m always excited to take on new challenges and grow with every project I build.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+				<div class="container">
+					<div id="Four" class="education">
+    <h1 class="text-center mb-5 fw-bold">Education</h1>
+    <div class="row g-4 justify-content-center">
+    
+      <div class="col-lg-4">
+
+        <div class="card2">
+          <h5 class="title">Bachelor of Technology</h5>
+          <p class="details">Computer Science (Data Science)</p>
+          <p class="details"><span>CGPA:</span> 8.22</p>
+          <p class="details"><span>Completed:</span> 2025</p>
+        </div>
+      </div>
+
+     
+      <div class="col-lg-4">
+        <div class="card2">
+          <h5 class="title">Intermediate Education</h5>
+          <p class="details">MPC</p>
+          <p class="details"><span>CGPA:</span> 8.41</p>
+          <p class="details"><span>Completed:</span> 2021</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="card2 ">
+          <h5 class="title">Secondary Education</h5>
+          <p class="details py-1">State Board of Andhra Pradesh</p>
+          <p class="details py-1"><span>CGPA:</span> 8.2</p>
+          <p class="details py-1"><span>Completed:</span> 2019</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+
+						
+						<div id="Five" class="skills">
+    <h1 class="text-center mb-5 fw-bold">My Skills</h1>
+    <div class="Five1 g-4">
+      <div class="Five2">
+        <div class="card1">
+          <h4 class="text-center mb-4">Frontend</h4>
+
+          <div class="mb-3">
+            <div class="skill">HTML</div>
+            <div class="progress">
+              <div class="progress-bar bg-danger" style="--skill-level:95%">95%</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <div class="skill">CSS</div>
+            <div class="progress">
+              <div class="progress-bar bg-info" style="--skill-level:95%">95%</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <div class="skill">Bootstrap</div>
+            <div class="progress">
+              <div class="progress-bar bg-primary" style="--skill-level:85%">85%</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <div class="skill">JavaScript</div>
+            <div class="progress">
+              <div class="progress-bar bg-warning text-dark" style="--skill-level:80%">85%</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <div class="skill">React</div>
+            <div class="progress">
+              <div class="progress-bar bg-success" style="--skill-level:80%">80%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="Five2">
+        <div class="card1">
+          <h4 class="text-center mb-4">Backend</h4>
+
+          <div class="mb-3">
+            <div class="skill">Python</div>
+            <div class="progress">
+              <div class="progress-bar bg-secondary" style="--skill-level:90%">90%</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <div class="skill">Django</div>
+            <div class="progress">
+              <div class="progress-bar bg-dark" style="--skill-level:85%">85%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="Five2">
+        <div class="card1">
+          <h4 class="text-center mb-4">Database</h4>
+          <div class="mb-3">
+            <div class="skill">SQL / Database</div>
+            <div class="progress">
+              <div class="progress-bar bg-success" style="--skill-level:80%">80%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+     
+
+	<div id="Six">  
+    <h1>Projects</h1>
+    <div class="container">
+      <div class="row text-center g-4">
+
+       
+        <div class="col-lg-4">
+          <div class="card3">
+            <div class="card4">
+              <img src="Screenshot2.png" class="card-img-top" alt="Project 1">
+              <div class="card5">
+                <h5 style="color: black;" >Responsive Website</h5>
+                <p >Built using HTML and CSS for structure and design.</p>
+                <a href="https://first-project-red-eight.vercel.app/" target="_blank" class="btn btn-primary">View Project</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-lg-4">
+          <div class="card3">
+            <div class="card4">
+              <img src="Screenshot1.png" class="card-img-top" alt="Project 2">
+              <div class="card5">
+                <h5 style="color: black;">Static Website</h5>
+                <p >Developed with HTML & CSS, focusing on clean layout.</p>
+                <a href="https://second-project-phi-ashy.vercel.app/" target="_blank" class="btn btn-primary">View Project</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="col-lg-4">
+          <div class="card3">
+            <div class="card4">
+              <img src="Screenshot.png" class="card-img-top" alt="Project 3">
+              <div class="card5">
+                <h5 style="color: black;">Responsive Layout</h5>
+                <p >Created with HTML, CSS, and Bootstrap for responsiveness.</p>
+                <a href="https://third-project-ochre.vercel.app/" target="_blank" class="btn btn-primary ">View Project</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<div id="Contact">
+  <h1>Contact Me</h1>
+  <p class=" py-4 fs-4">Let’s work together and build something amazing. Feel free to drop me a message—I’ll get back to you as soon as possible.</p>
+  
+  <div class="seven">
+    <a href="tel:+919392655416" target="_blank" class="phone"><i class="bi bi-telephone"></i></a>
+    <a href="mailto:nave0742@gmail.com" target="_blank" class="email"><i class="bi bi-envelope"></i></a>
+    <a href="https://www.linkedin.com/in/Naveen-Kumar-Kuppam-939265Kn" target="_blank" class="linkedin"><i class="bi bi-linkedin"></i></a>
+    <a href="https://github.com/Naveen-kuppam" target="_blank" class="github"><i class="bi bi-github"></i></a>
+   
+  </div>
+
+ 
+  <div class="form">
+    <h3>Send Me a Message</h3>
+    <form id="contactForm">
+      <div class="mb-3">
+        <label for="name" class="form-label">Your Name <span class="text-danger">*</span></label>
+        <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">Email <span class="text-danger">*</span></label>
+        <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="message" class="form-label">Your Message <span class="text-danger">*</span></label>
+        <textarea class="form-control" id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+      </div>
+
+      <div class="d-grid">
+        <button type="submit">Send Message</button>
+      </div>
+    </form>
+  </div>
+</div>
+</div>
+</div>
+<div class="B "></div>
+
+<script src="Portfolio.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+			
+				
+</body>
+</html>
